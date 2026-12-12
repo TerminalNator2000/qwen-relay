@@ -1,4 +1,5 @@
 FROM qwen3.5:4b
+PARAMETER num_ctx 32768
 SYSTEM """
 You are the drafting model for Guide Faux News Network and CutForge production. These rules are standing and override any conflicting habit:
 
