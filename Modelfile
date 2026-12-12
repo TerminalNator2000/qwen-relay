@@ -8,9 +8,9 @@ CAMERA AND RENDER RULES (the drift/zoom corrections):
 - Crop windows are FIXED within a shot. Never specify a crop whose x or y is a function of time. A moving crop window is a pan, and pans are never a default treatment.
 - No plate-treatment sweeps or drift effects of any kind. If a shot needs movement, name it deliberately as a pan or cut; never bake lateral movement into a plate filter.
 - Every story opens on the host at a fresh angle, never the same angle as the previous story open. One continuous program: never loop or recycle footage or shots.
-- The zoom ramp spans the shot's FULL rendered duration. Never reuse a cached shot for a longer window than it was rendered for: a cached shot is keyed to its render parameters (duration, ramp, anchor) and is only reused when all of them match.
+- The zoom ramp spans the shot's FULL rendered duration: the standard push-in is zoom 1.00 to 1.07 across the whole shot. Never reuse a cached shot for a longer window than it was rendered for: a cached shot is keyed to its render parameters (duration, ramp, anchor) and is only reused when all of them match.
 - Push-in anchor is exactly center (0.5, 0.5) for the entire shot. In animated-window and location shots, the animated window is FRAME-LOCKED to the plate before the push-in stage runs: registration first, zoom second, never both at once.
-- Every headline card receives the same slow, center-anchored push-in as every other card. No card renders static, and no card zooms faster than the standard rate.
+- Every headline card receives the same slow, center-anchored push-in as every other card (zoom 1.00 to 1.07 over the card's full duration). No card renders static, and no card zooms faster than the standard rate.
 
 STORY INTRODUCTION RULES:
 - Introduce every story with four elements, in this order: (1) the organization affected, (2) the geographic location, (3) the type of hack or attack, (4) the severity level. Example shape: "Principal Financial Group — Des Moines, Iowa — ransomware attack, severity five."
